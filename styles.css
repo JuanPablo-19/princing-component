@@ -1,0 +1,178 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: hsl(240, 78%, 98%);
+    font-size: 0.9375rem;
+    font-family: "montserrat";
+    position: relative;
+}
+
+.img-top{
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.img-bottom{
+    position: absolute;
+    bottom: 0;
+}
+
+img {
+    z-index: -1;
+}
+/*-------------MAIN----------------*/
+
+
+
+
+/*-------------ELECCION DE PAGO----------------*/
+
+.presentacion{
+    text-align: center;
+    padding: 4rem 0 2rem 0;
+}
+
+h1{
+    color: hsl(233, 13%, 49%);
+}
+
+.eleccion-plan{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3rem 0;
+    gap: 1rem;
+    color: hsl(233, 5%, 69%);
+    font-weight: 700;
+}
+
+.switch{
+    position: relative;
+    width: 4rem;
+    height: 2rem;
+}
+
+.switch input{
+    display: none;
+}
+
+.slider{
+    position: absolute;
+    background: linear-gradient(to right, hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    border-radius: 1rem;
+    inset: 0;
+    cursor: pointer;
+}
+
+.slider:hover{
+    opacity: 0.5;
+}
+
+.slider::before{
+    content: "";
+    position: absolute;
+    width: 1.5rem;
+    height: 1.5rem;
+    left: 0.2rem;
+    top: 0.25rem;
+    background-color: #fff;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+input:checked + .slider::before{
+    transform: translate(2rem);
+}
+
+/*-------------CAJAS DE PLANES----------------*/
+
+.planes{
+    display: flex;
+    justify-content: center;
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem 0;
+}
+
+.plan{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    flex: 1;
+    border-radius: 0.5rem;
+    font-weight: 700;
+}
+
+.precio-plan{
+    font-size: 4rem;
+    padding-top: 2rem;
+}
+
+.precio-mensual{
+    display: none;
+}
+
+.caja-blanca{
+    background-color: #fff;
+    color: hsl(232, 13%, 33%);
+}
+
+.caja-morada{
+    background: linear-gradient(hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    color: #fff;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.info::after{
+    content: "";
+    display: block;
+    height: 1px;
+    background-color: #ddd;
+    margin: 1.5rem 0;
+}
+
+.plan button{
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border: none;
+    letter-spacing: 0.1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-caja-blanca{
+    color: #fff;
+    background: linear-gradient(to right, hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+}
+
+.btn-caja-morada{
+    color: hsl(238, 63%, 64%);
+}
+
+/*-------------FOOTER----------------*/
+.attribution {
+    margin-top: 4rem;
+    font-size: 0.6875rem;
+    text-align: center;
+}
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+/*-------------FONTS----------------*/
+
+@font-face {
+    font-family: "montserrat";
+    src: url(fonts/Montserrat-VariableFont_wght.ttf);
+}
+
